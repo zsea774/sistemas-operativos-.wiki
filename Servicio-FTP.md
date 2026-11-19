@@ -25,10 +25,10 @@ A continuación, realiza una prueba de acceso local en la terminal de CentOS eje
 
 Ejecuta los siguientes comandos para permitir el tráfico del servicio FTP y verificar que la regla quede aplicada:
 
-- `sudo firewall-cmd --list-all`
-- `sudo firewall-cmd --permanent --add-service=ftp`
-- `sudo firewall-cmd --reload`
-- `sudo firewall-cmd --list-all`
+1.  `sudo firewall-cmd --list-all`
+2.  `sudo firewall-cmd --permanent --add-service=ftp`
+3.  `sudo firewall-cmd --reload`
+4.  `sudo firewall-cmd --list-all`
 
 **Creación de usuario exclusivo para FTP (sin acceso a terminal):**
 
@@ -59,9 +59,9 @@ Si al iniciar sesión con el nuevo usuario ocurre un error de acceso por permiso
 
 Al final del documento, añade la directiva `allow_writeable_chroot=YES`, guarda presionando `Ctrl + O`, luego `Enter` y sal con `Ctrl + X`. Reinicia el servicio y valida nuevamente:
 
-- `sudo systemctl restart vsftpd`
-- `sudo systemctl status vsftpd`
-- `ftp localhost`
+1. `sudo systemctl restart vsftpd`
+2. `sudo systemctl status vsftpd`
+3. `ftp localhost`
 
 **Conexión desde el cliente MobaXterm:**
 
