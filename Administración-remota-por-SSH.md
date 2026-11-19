@@ -30,4 +30,5 @@ Después, abre **MobaXterm** en Windows, haz clic en **Session** (arriba a la iz
 
 Resultado de conexión:
 - `ssh -p 2222 acarmona@192.168.1.53`
-<img width="299" height="626" alt="Screenshot 2026-11-15 104629" src="https://github.com/user-attachments/assets/2452d4fb-f0f1-42e4-9ea8-2e7c071e94de" />
+<img width="626" height="299" alt="Screenshot 2026-11-15 104629" src="https://github.com/user-attachments/assets/c54aeb53-73b8-4447-a778-3855c7f5157c" />
+
